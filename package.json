@@ -1,0 +1,24 @@
+{
+  "name": "hertzflow-volume-bot",
+  "version": "1.0.0",
+  "description": "Open/close cycle bot that generates trading volume on HertzFlow (BNB Smart Chain)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@hertzflow/sdk-v2": "latest",
+    "dotenv": "^16.4.5",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
